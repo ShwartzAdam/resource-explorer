@@ -20,6 +20,16 @@ function App() {
     [selectedIds],
   );
 
+  function handleFiltersChange(key: keyof typeof filters.value, value: string | string[]) {
+    filters.set(key, value);
+    clear();
+  }
+
+  function handleFiltersClear() {
+    filters.clear();
+    clear();
+  }
+
   function handleCreateApplication(name: string, description: string) {
     const application = createApplication(name, description, Array.from(selectedIds));
     clear();
@@ -47,8 +57,8 @@ function App() {
         <ResourcesPanel
           resources={resources}
           filters={filters.value}
-          onFiltersChange={filters.set}
-          onFiltersClear={filters.clear}
+          onFiltersChange={handleFiltersChange}
+          onFiltersClear={handleFiltersClear}
           sort={sort.value}
           onSort={sort.set}
           page={page.value}
