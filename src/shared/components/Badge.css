@@ -1,0 +1,47 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-sm);
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  background: var(--color-border);
+  color: var(--color-text-muted);
+}
+
+.badge--provider-aws {
+  background: var(--color-provider-aws-bg);
+  color: var(--color-provider-aws);
+}
+
+.badge--provider-gcp {
+  background: var(--color-provider-gcp-bg);
+  color: var(--color-provider-gcp);
+}
+
+.badge--provider-azure {
+  background: var(--color-provider-azure-bg);
+  color: var(--color-provider-azure);
+}
+
+.badge--criticality-low {
+  background: var(--color-crit-low-bg);
+  color: var(--color-crit-low);
+}
+
+.badge--criticality-medium {
+  background: var(--color-crit-medium-bg);
+  color: var(--color-crit-medium);
+}
+
+.badge--criticality-high {
+  background: var(--color-crit-high-bg);
+  color: var(--color-crit-high);
+}
+
+.badge--criticality-critical {
+  background: var(--color-crit-critical-bg);
+  color: var(--color-crit-critical);
+}

@@ -1,0 +1,75 @@
+.application-graph {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 760 / 380;
+  background-color: var(--color-surface);
+  background-image: radial-gradient(var(--color-border) 1px, transparent 1px);
+  background-size: 18px 18px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.application-graph__canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.application-graph__edge {
+  stroke: var(--color-border);
+  stroke-width: 1.5;
+}
+
+.application-graph__node {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  cursor: default;
+  display: -webkit-box;
+  width: 150px;
+  padding: var(--space-2) var(--space-3);
+  white-space: pre-line;
+  text-align: center;
+  font-size: 0.75rem;
+  border-radius: var(--radius-sm);
+  border-width: 1px;
+  border-style: solid;
+  line-height: 1.3;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.application-graph__node--application {
+  font-weight: 700;
+  font-size: 0.875rem;
+  background: var(--color-accent);
+  color: var(--color-accent-contrast);
+  border-color: var(--color-accent);
+}
+
+.application-graph__node--criticality-low {
+  background: var(--color-crit-low-bg);
+  border-color: var(--color-crit-low);
+  color: var(--color-crit-low);
+}
+
+.application-graph__node--criticality-medium {
+  background: var(--color-crit-medium-bg);
+  border-color: var(--color-crit-medium);
+  color: var(--color-crit-medium);
+}
+
+.application-graph__node--criticality-high {
+  background: var(--color-crit-high-bg);
+  border-color: var(--color-crit-high);
+  color: var(--color-crit-high);
+}
+
+.application-graph__node--criticality-critical {
+  background: var(--color-crit-critical-bg);
+  border-color: var(--color-crit-critical);
+  color: var(--color-crit-critical);
+}

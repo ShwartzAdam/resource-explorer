@@ -1,0 +1,58 @@
+.create-application-modal {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.create-application-modal__field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.create-application-modal__field label,
+.create-application-modal__label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.create-application-modal__field input,
+.create-application-modal__textarea {
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-bg);
+}
+
+.create-application-modal__textarea {
+  font: inherit;
+  resize: vertical;
+}
+
+.create-application-modal__resources {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+.create-application-modal__resource {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-bg);
+}
+
+.create-application-modal__resource-name {
+  font-weight: 600;
+  font-size: 0.875rem;
+  flex: 1;
+}

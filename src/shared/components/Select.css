@@ -1,0 +1,120 @@
+.select {
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.select__trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  width: 160px;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-bg);
+  cursor: pointer;
+  text-align: left;
+  text-transform: capitalize;
+}
+
+.select__trigger span {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.select__trigger:hover {
+  border-color: var(--color-accent);
+}
+
+.select__trigger-label--placeholder {
+  text-transform: none;
+  color: var(--color-text-muted);
+}
+
+.select__chevron {
+  color: var(--color-text);
+  opacity: 0.6;
+  flex: 0 0 auto;
+}
+
+.select__panel {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  z-index: 50;
+  min-width: 100%;
+  padding: var(--space-1);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: 0 8px 24px rgba(15, 18, 25, 0.15);
+}
+
+.select__panel ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.select__option {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  width: 100%;
+  padding: var(--space-2) var(--space-3);
+  border: none;
+  border-radius: var(--radius-sm);
+  background: none;
+  text-align: left;
+  font-size: 0.875rem;
+  cursor: pointer;
+  text-transform: capitalize;
+  white-space: nowrap;
+}
+
+.select__option:hover {
+  background: var(--color-bg);
+}
+
+.select__option--active {
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+.select__checkbox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: 15px;
+  height: 15px;
+  border: 1px solid var(--color-border);
+  border-radius: 3px;
+  color: var(--color-accent-contrast);
+}
+
+.select__checkbox--checked {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+.select__clear {
+  display: block;
+  width: 100%;
+  margin-top: var(--space-1);
+  padding: var(--space-2) var(--space-3);
+  border: none;
+  border-top: 1px solid var(--color-border);
+  border-radius: 0;
+  background: none;
+  text-align: left;
+  font-size: 0.8125rem;
+  color: var(--color-text-muted);
+  cursor: pointer;
+}
+
+.select__clear:hover {
+  color: var(--color-accent);
+}

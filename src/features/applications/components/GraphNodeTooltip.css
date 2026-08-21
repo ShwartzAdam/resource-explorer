@@ -1,0 +1,61 @@
+.graph-node-tooltip {
+  position: fixed;
+  transform: translate(-50%, calc(-100% - 10px));
+  z-index: 200;
+  min-width: 200px;
+  max-width: 260px;
+  background: var(--color-text);
+  color: var(--color-surface);
+  border-radius: var(--radius-sm);
+  padding: var(--space-3);
+  font-size: 0.75rem;
+  line-height: 1.4;
+  box-shadow: 0 8px 24px rgba(15, 18, 25, 0.3);
+  pointer-events: none;
+}
+
+.graph-node-tooltip::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 5px solid transparent;
+  border-top-color: var(--color-text);
+}
+
+.graph-node-tooltip__title {
+  font-weight: 700;
+  font-size: 0.8125rem;
+  margin-bottom: var(--space-2);
+}
+
+.graph-node-tooltip__description {
+  color: var(--color-border);
+  margin-bottom: var(--space-2);
+}
+
+.graph-node-tooltip__row {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: 1px 0;
+}
+
+.graph-node-tooltip__row span:first-child {
+  color: var(--color-border);
+}
+
+.graph-node-tooltip__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  margin-top: var(--space-2);
+}
+
+.graph-node-tooltip__tag {
+  padding: 1px var(--space-2);
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.15);
+  font-size: 0.6875rem;
+}
